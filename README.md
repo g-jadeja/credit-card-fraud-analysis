@@ -57,7 +57,7 @@ Rules were tested on Jan–Sep (train) and Oct–Dec (test):
 
 ## Repository Contents
 
-- `sql/` – queries
-- `data/` – exported CSVs used in Tableau
-- `excel/` – cross-check workbook
-- `images/` – dashboard screenshots
+- `SQL/` – queries
+- `Exports/` – exported CSVs used in Tableau
+- `Excel/` – cross-check workbook
+- `Images/` – dashboard screenshots
