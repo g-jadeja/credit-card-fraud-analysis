@@ -17,7 +17,7 @@ I analyzed 100,000 simulated credit card transactions from 2026 to find where fr
 - **Country:** Romania, Russia, Nigeria and China run at 9.9% to 12.9%, against 0.35% for the USA.
 - **Time of day:** Fraud is about 8.5% between 1 and 4 a.m., against about 2% in the rest of the day. Day of week matters much less.
 
-![Where and When dashboard](Images/Where and When.png)
+![Where and When dashboard](Images/WhereandWhen.png)
 
 ## Screening Rules
 
