@@ -1,0 +1,16 @@
+merchant_category,txns,fraud_txns,fraud_rate_pct,loss
+"Travel & Airlines",6612,193,2.92,67964
+"Online Retail",13417,446,3.32,45288
+"Hotel & Lodging",6360,133,2.09,42513
+"Electronics & Technology",6934,142,2.05,32218
+"Healthcare & Pharmacy",7903,151,1.91,25799
+"Home Improvement",3824,74,1.94,11193
+"Grocery & Supermarket",12137,198,1.63,9832
+"Clothing & Apparel",6324,109,1.72,8919
+"Financial Services",873,16,1.83,7387
+"Auto & Transportation",3974,69,1.74,7179
+"Restaurant & Dining",12736,172,1.35,7011
+"Gas Station",10885,167,1.53,5703
+Education,1137,15,1.32,4209
+"Entertainment & Streaming",5848,146,2.50,3481
+"Utilities & Telecom",1036,24,2.32,1147

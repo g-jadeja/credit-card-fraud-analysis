@@ -1,0 +1,21 @@
+merchant_country,txns,fraud_txns,fraud_rate_pct
+Romania,943,122,12.94
+Russia,1046,119,11.38
+Nigeria,1261,138,10.94
+China,1682,166,9.87
+"South Korea",788,26,3.30
+"South Africa",1140,37,3.25
+Brazil,2354,70,2.97
+Canada,7238,205,2.83
+Australia,5423,153,2.82
+France,4521,126,2.79
+UAE,940,26,2.77
+Netherlands,3039,84,2.76
+Mexico,1921,52,2.71
+Italy,3344,87,2.60
+Germany,5651,143,2.53
+Spain,2849,72,2.53
+India,2175,54,2.48
+Japan,821,20,2.44
+UK,8349,198,2.37
+USA,44515,157,0.35

@@ -1,0 +1,5 @@
+fraud_type,txns,loss
+Card-Not-Present,1054,150504
+Account-Takeover,447,62294
+Synthetic-Identity,309,34860
+Card-Present,245,32184

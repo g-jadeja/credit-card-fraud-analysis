@@ -1,0 +1,9 @@
+﻿period,metric,value
+Train (Jan–Sep),Flagged %,11.50%
+Train (Jan–Sep),Precision %,7.70%
+Train (Jan–Sep),Recall %,43.80%
+Train (Jan–Sep),Loss caught %,64.40%
+Test (Oct–Dec),Flagged %,11.30%
+Test (Oct–Dec),Precision %,7.90%
+Test (Oct–Dec),Recall %,41.30%
+Test (Oct–Dec),Loss caught %,62.40%

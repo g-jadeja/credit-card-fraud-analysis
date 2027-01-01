@@ -1,0 +1,2 @@
+total_txns,flagged_txns,pct_flagged,fraud_caught,total_fraud,precision_pct,recall_pct,loss_caught_pct
+74663,8610,11.5,659,1505,7.7,43.8,64.4

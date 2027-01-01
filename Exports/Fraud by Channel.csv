@@ -1,0 +1,5 @@
+transaction_channel,txns,fraud_txns,fraud_rate_pct,loss
+Online,45532,1447,3.18,194047
+"Mobile App",12759,244,1.91,45770
+ATM,5932,77,1.30,8039
+In-store,35777,287,0.80,31986

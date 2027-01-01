@@ -1,0 +1,4 @@
+account_age_band,txns,fraud_rate_pct
+0-90 days,10608,4.85
+91-365 days,25667,1.89
+Over 1 year,63725,1.66
