@@ -4,7 +4,7 @@
 **Live dashboard:** [View on Tableau Public
 (https://public.tableau.com/views/GauravJadejaCreditCardFraudAnalysis/Recommendations?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
-![Overview dashboard](Images/overview.png)
+![Overview dashboard](Images/Overview.png)
 
 ## Summary
 
@@ -17,7 +17,7 @@ I analyzed 100,000 simulated credit card transactions from 2026 to find where fr
 - **Country:** Romania, Russia, Nigeria and China run at 9.9% to 12.9%, against 0.35% for the USA.
 - **Time of day:** Fraud is about 8.5% between 1 and 4 a.m., against about 2% in the rest of the day. Day of week matters much less.
 
-![Where and When dashboard](images/02_where_and_when.png)
+![Where and When dashboard](Images/Where and When.png)
 
 ## Screening Rules
 
@@ -40,7 +40,7 @@ Rules were tested on Jan–Sep (train) and Oct–Dec (test):
 2. **Target the risk.** Prioritize online activity between 1 and 4 a.m. and transactions tied to high-risk countries.
 3. **Re-test quarterly.** Confirm the rules still hold on new data.
 
-![Recommendations dashboard](images/03_recommendations.png)
+![Recommendations dashboard](Images/Recommendations.png)
 
 ## Method
 
